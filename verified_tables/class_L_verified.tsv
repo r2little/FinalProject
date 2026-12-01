@@ -1,0 +1,13 @@
+COG_ID	Gene	COG_Cat	KEGG_ko	HCDSEM	HCTETUND1	HCTETUND2	MAGTDC	SMDSEM	SMTETUND	Description
+COG0305	dnaB	L	K02314	0	0	0	0	1	1	Replicative DNA helicase
+COG0587	dnaE	L	K02337	1	1	1	3	1	1	DNA polymerase III, alpha subunit
+COG0592	dnaN	L	K02338	0	0	0	0	1	1	DNA polymerase III sliding clamp (beta) subunit, PCNA homolog
+COG2812	dnaX	L	K02343	0	0	0	0	1	1	DNA polymerase III, gamma/tau subunits
+COG0847	exoX	L	K02342	1	0	1	2	0	0	DNA polymerase III, epsilon subunit or related 3'-5' exonuclease
+COG0188	gyrA	L	K02469	0	0	0	0	1	0	DNA gyrase/topoisomerase IV, subunit A
+COG0187	gyrB	L	K02470	0	0	0	0	1	1	DNA gyrase/topoisomerase IV, subunit B
+COG1466	holA	L	K02340	0	0	0	0	1	1	DNA polymerase III, delta subunit
+COG0323	mutL	L	K03572	0	0	0	0	1	1	DNA mismatch repair ATPase MutL
+COG0249	mutS	L	K03555	0	0	0	0	1	1	DNA mismatch repair ATPase MutS
+COG0536	obg	DL	K03979	0	0	0	0	1	1	GTPase involved in cell partioning and DNA repair
+COG0816	YqgF	JLK	K07447	0	1	0	0	1	1	YqgF/RuvX protein, pre-16S rRNA maturation RNase/Holliday junction resolvase/anti-termination factor

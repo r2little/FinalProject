@@ -1,0 +1,21 @@
+Category	Module_ID	Module_Name	HCDSEM	HCTETUND1	HCTETUND2	HCTETUND_Union	MAGTDC	SMDSEM	SMTETUND
+Karelsulcia Essential AA	M00016	Lysine biosynthesis (DAP)	0	0	0	0	0	9	9
+Karelsulcia Essential AA	M00018	Threonine biosynthesis	0	0	0	0	0	5	5
+Karelsulcia Essential AA	M00019	Valine/Isoleucine biosynthesis	0	0	0	0	0	4	4
+Karelsulcia Essential AA	M00570	Isoleucine biosynthesis (from Thr)	0	0	0	0	0	5	5
+Karelsulcia Essential AA	M00432	Leucine biosynthesis	0	0	0	0	0	4	4
+Karelsulcia Essential AA	M00022	Shikimate/Chorismate (Trp/Phe precursor)	0	0	0	0	0	6	6
+Karelsulcia Essential AA	M00023	Tryptophan biosynthesis	0	0	0	0	0	6	6
+Karelsulcia Essential AA	M00024	Phenylalanine biosynthesis	0	0	0	0	0	2	2
+Karelsulcia Essential AA	M00028	Ornithine biosynthesis (Arg part 1)	0	0	0	0	0	4	4
+Karelsulcia Essential AA	M00845	Arginine biosynthesis (from Glu)	0	0	0	0	0	6	6
+Karelsulcia Essential AA	M00844	Arginine biosynthesis (Orn -> Arg)	0	0	0	0	0	3	3
+Shared / Collaborative AA	M00017	Methionine biosynthesis	2	1	1	2	2	3	3
+Hodgkinia Essential AA	M00026	Histidine biosynthesis	10	7	8	9	9	0	0
+Hodgkinia Vitamin B12	M00122	Cobalamin (cobinamide -> B12)	5	3	2	5	5	0	0
+Hodgkinia Vitamin B12	M00924	Cobalamin (anaerobic)	5	0	5	5	4	0	0
+Hodgkinia Vitamin B12	M00925	Cobalamin (aerobic)	7	3	4	7	6	0	0
+Other Cofactors	M00125	Riboflavin (B2)	2	2	1	2	2	0	0
+Other Cofactors	M00126	Tetrahydrofolate (B9)	1	1	1	1	2	0	0
+Other Cofactors	M00119	Pantothenate (B5)	0	0	0	0	0	1	1
+Other Cofactors	M00121	Heme biosynthesis	1	1	1	1	1	1	1

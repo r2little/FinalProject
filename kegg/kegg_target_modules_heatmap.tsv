@@ -1,0 +1,13 @@
+category	module_label	module_id	HCDSEM	HCTETUND1	HCTETUND2	MAGTDC	SMDSEM	SMTETUND
+Sulcia Amino Acids	M00016: Lysine biosynthesis	M00016	0	0	0	0	9	9
+Methionine	M00017: Methionine biosynthesis	M00017	2	1	1	2	3	3
+Sulcia Amino Acids	M00019: Valine/isoleucine biosynthesis	M00019	0	0	0	0	4	4
+Sulcia Amino Acids	M00023: Tryptophan biosynthesis	M00023	0	0	0	0	7	7
+Histidine	M00026: Histidine biosynthesis	M00026	10	7	8	9	0	0
+Other Vitamins	M00119: Pantothenate (B5)	M00119	0	0	0	0	1	1
+Other Vitamins	M00121: Heme	M00121	1	1	1	1	1	1
+Vitamin B12	M00122: Cobalamin (cobinamide -> cobalamin)	M00122	5	3	2	5	0	0
+Other Vitamins	M00125: Riboflavin (B2)	M00125	2	2	1	2	0	0
+Other Vitamins	M00126: Tetrahydrofolate (B9)	M00126	1	1	1	4	0	0
+Vitamin B12	M00924: Cobalamin (anaerobic)	M00924	5	0	5	4	0	0
+Vitamin B12	M00925: Cobalamin (aerobic)	M00925	7	3	4	6	0	0
