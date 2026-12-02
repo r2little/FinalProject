@@ -1,0 +1,32 @@
+##gff-version 3
+##sequence-region CP001226 1 143795
+CP001226	Custom	Key_Pathway	1	1434	.	+	.	ID=Key_Pathway_HCDSEM_001;Name=cobQ;Note=putative cobyric acid synthase CobQ
+CP001226	Custom	Key_Pathway	1434	1910	.	+	.	ID=Key_Pathway_HCDSEM_002;Name=cobP;Note=putative adenosylcobinamide kinase
+CP001226	Custom	Key_Pathway	1911	5063	.	+	.	ID=Key_Pathway_HCDSEM_003;Name=cobN;Note=putative cobaltochelatase, CobN subunit
+CP001226	Custom	Key_Pathway	5048	5533	.	+	.	ID=Key_Pathway_HCDSEM_004;Name=cobO;Note=putative cob(I)alamin adenosyltransferase
+CP001226	Custom	Key_Pathway	5543	6283	.	+	.	ID=Key_Pathway_HCDSEM_005;Name=cbiX;Note=putative sirohydrochlorin cobaltochelatase
+CP001226	Custom	Key_Pathway	6313	6882	.	+	.	ID=Key_Pathway_HCDSEM_006;Name=cobH;Note=putative precorrin-8X methylmutase
+CP001226	Custom	Key_Pathway	8513	9541	.	+	.	ID=Key_Pathway_HCDSEM_009;Name=cobJ;Note=putative precorrin-3B C17-methyltransferase
+CP001226	Custom	Key_Pathway	9544	10272	.	+	.	ID=Key_Pathway_HCDSEM_010;Name=cobM;Note=putative precorrin-4 C11-methyltransferase
+CP001226	Custom	Key_Pathway	12321	12992	.	+	.	ID=Key_Pathway_HCDSEM_013;Name=cobA;Note=putative uroporphyrin-III c-methyltransferase
+CP001226	Custom	Key_Pathway	14191	15039	.	+	.	ID=Key_Pathway_HCDSEM_015;Name=cobD;Note=putative cobalamin biosynthesis protein CobD
+CP001226	Custom	Key_Pathway	16711	17259	.	-	.	ID=Key_Pathway_HCDSEM_018;Name=dnaQ;Note=putative DNA polymerase III, epsilon subunit
+CP001226	Custom	Key_Pathway	20861	21439	.	+	.	ID=Key_Pathway_HCDSEM_024;Name=hisB;Note=putative imidazoleglycerol-phosphate dehydratase
+CP001226	Custom	Key_Pathway	21430	22053	.	+	.	ID=Key_Pathway_HCDSEM_025;Name=hisH;Note=imidazole glycerol phosphate synthase, glutamine amidotransferase subunit
+CP001226	Custom	Key_Pathway	22057	22782	.	+	.	ID=Key_Pathway_HCDSEM_026;Name=hisA;Note=putative phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase
+CP001226	Custom	Key_Pathway	22785	23579	.	+	.	ID=Key_Pathway_HCDSEM_027;Name=hisF;Note=putative imidazoleglycerol phosphate synthase, cyclase subunit
+CP001226	Custom	Key_Pathway	23599	24360	.	+	.	ID=Key_Pathway_HCDSEM_028;Name=hisI;Note=putative phosphoribosyl-ATP diphosphatase
+CP001226	Custom	Key_Pathway	24555	25445	.	+	.	ID=Key_Pathway_HCDSEM_030;Name=metF;Note=putative 5,10-methylenetetrahydrofolate reductase
+CP001226	Custom	Key_Pathway	34543	35355	.	+	.	ID=Key_Pathway_HCDSEM_044;Name=hisN;Note=putative phosphatase
+CP001226	Custom	Key_Pathway	35880	36761	.	-	.	ID=Key_Pathway_HCDSEM_045;Name=cobT;Note=putative cobaltochelatase cobT subunit
+CP001226	Custom	Key_Pathway	36778	37728	.	-	.	ID=Key_Pathway_HCDSEM_046;Name=cobS;Note=putative cobaltochelatase, pCobS small subunit
+CP001226	Custom	Key_Pathway	39852	40157	.	+	.	ID=Key_Pathway_HCDSEM_049;Name=purD;Note=putative phosphoribosyl-AMP cyclohydrolase
+CP001226	Custom	Key_Pathway	73047	74333	.	+	.	ID=Key_Pathway_HCDSEM_101;Name=hisD;Note=histidinal/histidinol dehydrogenase
+CP001226	Custom	Key_Pathway	74775	77762	.	-	.	ID=Key_Pathway_HCDSEM_104;Name=dnaE;Note=DNA polymerase III, alpha subunit
+CP001226	Custom	Key_Pathway	101915	103246	.	+	.	ID=Key_Pathway_HCDSEM_138;Name=hisS;Note=putative histidyl-tRNA synthetase
+CP001226	Custom	Key_Pathway	104071	104772	.	+	.	ID=Key_Pathway_HCDSEM_140;Name=hisG;Note=putative ATP phosphoribosyltransferase
+CP001226	Custom	Key_Pathway	105358	106572	.	+	.	ID=Key_Pathway_HCDSEM_144;Name=metC;Note=putative cystathionine beta-lyase
+CP001226	Custom	Key_Pathway	118805	120289	.	-	.	ID=Key_Pathway_HCDSEM_157;Name=metG;Note=putative methionyl-tRNA synthetase
+CP001226	Custom	Key_Pathway	120268	121464	.	-	.	ID=Key_Pathway_HCDSEM_158;Name=hisC;Note=putative histidinol-phosphate aminotransferase
+CP001226	Custom	Key_Pathway	123814	127371	.	-	.	ID=Key_Pathway_HCDSEM_166;Name=metH;Note=putative B12-dependent methionine synthase
+CP001226	Custom	Key_Pathway	133764	134540	.	-	.	ID=Key_Pathway_HCDSEM_176;Name=cobS;Note=putative cobalamin 5'-phosphate synthase

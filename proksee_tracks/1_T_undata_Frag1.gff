@@ -1,0 +1,95 @@
+##gff-version 3
+##sequence-region CP001226 1 143795
+CP001226	Custom	T_undata_Frag1	1	1434	.	+	.	ID=T_undata_Frag1_HCDSEM_001;Name=cobQ;Note=putative cobyric acid synthase CobQ
+CP001226	Custom	T_undata_Frag1	1434	1910	.	+	.	ID=T_undata_Frag1_HCDSEM_002;Name=cobP;Note=putative adenosylcobinamide kinase
+CP001226	Custom	T_undata_Frag1	1911	5063	.	+	.	ID=T_undata_Frag1_HCDSEM_003;Name=cobN;Note=putative cobaltochelatase, CobN subunit
+CP001226	Custom	T_undata_Frag1	14191	15039	.	+	.	ID=T_undata_Frag1_HCDSEM_015;Name=cobD;Note=putative cobalamin biosynthesis protein CobD
+CP001226	Custom	T_undata_Frag1	15593	16714	.	+	.	ID=T_undata_Frag1_HCDSEM_017;Name=rpoD;Note=putative RNA polymerase sigma factor
+CP001226	Custom	T_undata_Frag1	19937	20239	.	+	.	ID=T_undata_Frag1_HCDSEM_021;Name=rplM;Note=putative 50S ribosomal subunit protein L13
+CP001226	Custom	T_undata_Frag1	20232	20639	.	+	.	ID=T_undata_Frag1_HCDSEM_022;Name=rpsI;Note=putative 30S ribosomal subunit protein S9
+CP001226	Custom	T_undata_Frag1	20861	21439	.	+	.	ID=T_undata_Frag1_HCDSEM_024;Name=hisB;Note=putative imidazoleglycerol-phosphate dehydratase
+CP001226	Custom	T_undata_Frag1	21430	22053	.	+	.	ID=T_undata_Frag1_HCDSEM_025;Name=hisH;Note=imidazole glycerol phosphate synthase, glutamine amidotransferase subunit
+CP001226	Custom	T_undata_Frag1	22057	22782	.	+	.	ID=T_undata_Frag1_HCDSEM_026;Name=hisA;Note=putative phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase
+CP001226	Custom	T_undata_Frag1	22785	23579	.	+	.	ID=T_undata_Frag1_HCDSEM_027;Name=hisF;Note=putative imidazoleglycerol phosphate synthase, cyclase subunit
+CP001226	Custom	T_undata_Frag1	23599	24360	.	+	.	ID=T_undata_Frag1_HCDSEM_028;Name=hisI;Note=putative phosphoribosyl-ATP diphosphatase
+CP001226	Custom	T_undata_Frag1	24555	25445	.	+	.	ID=T_undata_Frag1_HCDSEM_030;Name=metF;Note=putative 5,10-methylenetetrahydrofolate reductase
+CP001226	Custom	T_undata_Frag1	26464	27132	.	-	.	ID=T_undata_Frag1_HCDSEM_035;Name=HCDSEM_035;Note=conserved hypothetical protein HCDSEM_035
+CP001226	Custom	T_undata_Frag1	31709	33826	.	+	.	ID=T_undata_Frag1_HCDSEM_042;Name=valS;Note=putative valyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	34543	35355	.	+	.	ID=T_undata_Frag1_HCDSEM_044;Name=HCDSEM_044;Note=putative phosphatase
+CP001226	Custom	T_undata_Frag1	35880	36761	.	-	.	ID=T_undata_Frag1_HCDSEM_045;Name=cobT;Note=putative cobaltochelatase cobT subunit
+CP001226	Custom	T_undata_Frag1	36778	37728	.	-	.	ID=T_undata_Frag1_HCDSEM_046;Name=HCDSEM_046;Note=putative cobaltochelatase, pCobS small subunit
+CP001226	Custom	T_undata_Frag1	39317	39868	.	+	.	ID=T_undata_Frag1_HCDSEM_048;Name=folE;Note=putative GTP cyclohydrolase I
+CP001226	Custom	T_undata_Frag1	40151	41551	.	+	.	ID=T_undata_Frag1_HCDSEM_050;Name=gltX;Note=putative glutamyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	43920	45338	.	+	.	ID=T_undata_Frag1_HCDSEM_059;Name=gatA;Note=putative aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit A
+CP001226	Custom	T_undata_Frag1	47919	51722	.	+	.	ID=T_undata_Frag1_HCDSEM_066;Name=rpoB;Note=putative DNA-directed RNA polymerase, beta subunit
+CP001226	Custom	T_undata_Frag1	51730	55860	.	+	.	ID=T_undata_Frag1_HCDSEM_067;Name=rpoC;Note=putative DNA-directed RNA polymerase beta' subunit
+CP001226	Custom	T_undata_Frag1	55848	56300	.	+	.	ID=T_undata_Frag1_HCDSEM_068;Name=rpsL;Note=30S ribosomal subunit protein S12
+CP001226	Custom	T_undata_Frag1	56293	56760	.	+	.	ID=T_undata_Frag1_HCDSEM_069;Name=rpsG;Note=putative 30S ribosomal subunit protein S7
+CP001226	Custom	T_undata_Frag1	56760	58793	.	+	.	ID=T_undata_Frag1_HCDSEM_070;Name=fusA;Note=putative translation elongation factor G
+CP001226	Custom	T_undata_Frag1	58786	59958	.	+	.	ID=T_undata_Frag1_HCDSEM_071;Name=tufA;Note=translation elongation factor Tu
+CP001226	Custom	T_undata_Frag1	59962	60303	.	+	.	ID=T_undata_Frag1_HCDSEM_072;Name=rpsJ;Note=putative 30S ribosomal subunit protein S10
+CP001226	Custom	T_undata_Frag1	60333	60878	.	+	.	ID=T_undata_Frag1_HCDSEM_073;Name=rplC;Note=putative 50S ribosomal subunit protein L3
+CP001226	Custom	T_undata_Frag1	61411	62232	.	+	.	ID=T_undata_Frag1_HCDSEM_075;Name=rplB;Note=50S ribosomal subunit protein L2
+CP001226	Custom	T_undata_Frag1	62234	62488	.	+	.	ID=T_undata_Frag1_HCDSEM_076;Name=rpsS;Note=30S ribosomal subunit protein S19
+CP001226	Custom	T_undata_Frag1	62807	63487	.	+	.	ID=T_undata_Frag1_HCDSEM_078;Name=rpsC;Note=putative 30S ribosomal subunit protein S3
+CP001226	Custom	T_undata_Frag1	63576	63845	.	+	.	ID=T_undata_Frag1_HCDSEM_079;Name=rplP;Note=50S ribosomal subunit protein L16
+CP001226	Custom	T_undata_Frag1	63839	64054	.	+	.	ID=T_undata_Frag1_HCDSEM_080;Name=rpsQ;Note=putative 30S ribosomal subunit protein S17
+CP001226	Custom	T_undata_Frag1	64123	64416	.	+	.	ID=T_undata_Frag1_HCDSEM_081;Name=rplN;Note=50S ribosomal subunit protein L14
+CP001226	Custom	T_undata_Frag1	64578	65135	.	+	.	ID=T_undata_Frag1_HCDSEM_083;Name=rplE;Note=putative 50S ribosomal subunit protein L5
+CP001226	Custom	T_undata_Frag1	65128	65433	.	+	.	ID=T_undata_Frag1_HCDSEM_084;Name=rpsN;Note=putative 30S ribosomal subunit protein S14
+CP001226	Custom	T_undata_Frag1	65427	65819	.	+	.	ID=T_undata_Frag1_HCDSEM_085;Name=rpsH;Note=putative 30S ribosomal subunit protein S8
+CP001226	Custom	T_undata_Frag1	65804	66295	.	+	.	ID=T_undata_Frag1_HCDSEM_086;Name=rplF;Note=putative 50S ribosomal subunit protein L6
+CP001226	Custom	T_undata_Frag1	66279	66533	.	+	.	ID=T_undata_Frag1_HCDSEM_087;Name=rplR;Note=putative 50S ribosomal subunit protein L18
+CP001226	Custom	T_undata_Frag1	66533	67114	.	+	.	ID=T_undata_Frag1_HCDSEM_088;Name=rpsE;Note=putative 30S ribosomal subunit protein S5
+CP001226	Custom	T_undata_Frag1	67105	67527	.	+	.	ID=T_undata_Frag1_HCDSEM_089;Name=rplO;Note=50S ribosomal subunit protein L15
+CP001226	Custom	T_undata_Frag1	67880	68275	.	+	.	ID=T_undata_Frag1_HCDSEM_091;Name=rpsK;Note=putative 30S ribosomal subunit protein S11
+CP001226	Custom	T_undata_Frag1	68278	68964	.	+	.	ID=T_undata_Frag1_HCDSEM_092;Name=rpoA;Note=putative DNA-directed RNA polymerase, alpha subunit
+CP001226	Custom	T_undata_Frag1	68957	69289	.	+	.	ID=T_undata_Frag1_HCDSEM_093;Name=rplQ;Note=putative 50S ribosomal subunit protein L17
+CP001226	Custom	T_undata_Frag1	69286	69801	.	-	.	ID=T_undata_Frag1_HCDSEM_094;Name=rplY;Note=putative Ribosomal L25/TL5/CTC 5S rRNA binding protein
+CP001226	Custom	T_undata_Frag1	70809	71696	.	+	.	ID=T_undata_Frag1_HCDSEM_097;Name=mnmA;Note=putative tRNA (5-methylaminomethyl-2-thiouridylate)-methyltransferase
+CP001226	Custom	T_undata_Frag1	73047	74333	.	+	.	ID=T_undata_Frag1_HCDSEM_101;Name=hisD;Note=histidinal/histidinol dehydrogenase
+CP001226	Custom	T_undata_Frag1	74318	74524	.	+	.	ID=T_undata_Frag1_HCDSEM_102;Name=infA;Note=putative translation initiation factor IF-1
+CP001226	Custom	T_undata_Frag1	74775	77762	.	-	.	ID=T_undata_Frag1_HCDSEM_104;Name=dnaE;Note=DNA polymerase III, alpha subunit
+CP001226	Custom	T_undata_Frag1	77752	78867	.	-	.	ID=T_undata_Frag1_HCDSEM_105;Name=proS;Note=putative prolyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	79227	79541	.	+	.	ID=T_undata_Frag1_HCDSEM_107;Name=rplS;Note=putative 50S ribosomal subunit protein L19
+CP001226	Custom	T_undata_Frag1	79626	80126	.	+	.	ID=T_undata_Frag1_HCDSEM_109;Name=def;Note=putative peptide deformylase
+CP001226	Custom	T_undata_Frag1	80070	81017	.	-	.	ID=T_undata_Frag1_HCDSEM_110;Name=cysK;Note=putative cysteine synthase A
+CP001226	Custom	T_undata_Frag1	81280	82245	.	+	.	ID=T_undata_Frag1_HCDSEM_112;Name=trpS;Note=putative tryptophanyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	82951	83730	.	-	.	ID=T_undata_Frag1_HCDSEM_115;Name=HCDSEM_115;Note=putative ferredoxin-NADP+ reductase protein
+CP001226	Custom	T_undata_Frag1	83876	85381	.	-	.	ID=T_undata_Frag1_HCDSEM_117;Name=cysI;Note=putative sulfite reductase hemoprotein subunit
+CP001226	Custom	T_undata_Frag1	85711	86724	.	-	.	ID=T_undata_Frag1_HCDSEM_119;Name=dnaJ;Note=putative chaperone protein DnaJ
+CP001226	Custom	T_undata_Frag1	86728	88614	.	-	.	ID=T_undata_Frag1_HCDSEM_120;Name=dnaK;Note=chaperone protein DnaK
+CP001226	Custom	T_undata_Frag1	90264	90875	.	+	.	ID=T_undata_Frag1_HCDSEM_123;Name=HCDSEM_123;Note=putative cytochrome c
+CP001226	Custom	T_undata_Frag1	98468	98719	.	-	.	ID=T_undata_Frag1_HCDSEM_133;Name=rpmA;Note=putative 50S ribosomal subunit protein L27
+CP001226	Custom	T_undata_Frag1	100434	101351	.	+	.	ID=T_undata_Frag1_HCDSEM_136;Name=ribD;Note=putative riboflavin biosynthesis protein RibD
+CP001226	Custom	T_undata_Frag1	101344	101886	.	+	.	ID=T_undata_Frag1_HCDSEM_137;Name=ribC;Note=putative riboflavin synthase subunit alpha
+CP001226	Custom	T_undata_Frag1	101915	103246	.	+	.	ID=T_undata_Frag1_HCDSEM_138;Name=hisS;Note=putative histidyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	104071	104772	.	+	.	ID=T_undata_Frag1_HCDSEM_140;Name=hisG;Note=putative ATP phosphoribosyltransferase
+CP001226	Custom	T_undata_Frag1	104760	105173	.	+	.	ID=T_undata_Frag1_HCDSEM_141;Name=ribE;Note=putative 6,7-dimethyl-8-ribityllumazine synthase
+CP001226	Custom	T_undata_Frag1	105358	106572	.	+	.	ID=T_undata_Frag1_HCDSEM_144;Name=metC;Note=putative cystathionine beta-lyase
+CP001226	Custom	T_undata_Frag1	106574	107236	.	+	.	ID=T_undata_Frag1_HCDSEM_145;Name=cysE;Note=putative serine acetyltransferase
+CP001226	Custom	T_undata_Frag1	107528	108349	.	+	.	ID=T_undata_Frag1_HCDSEM_147;Name=glyQ;Note=putative glycyl-tRNA synthetase, alpha subunit
+CP001226	Custom	T_undata_Frag1	109382	111916	.	-	.	ID=T_undata_Frag1_HCDSEM_149;Name=ileS;Note=putative isoleucyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	111919	112182	.	+	.	ID=T_undata_Frag1_HCDSEM_150;Name=groS;Note=putative co-chaperonin GroES
+CP001226	Custom	T_undata_Frag1	112175	113785	.	+	.	ID=T_undata_Frag1_HCDSEM_151;Name=groL;Note=chaperonin GroEL
+CP001226	Custom	T_undata_Frag1	113760	115487	.	-	.	ID=T_undata_Frag1_HCDSEM_152;Name=rpsA;Note=putative 30S ribosomal subunit protein S1
+CP001226	Custom	T_undata_Frag1	116273	117469	.	+	.	ID=T_undata_Frag1_HCDSEM_154;Name=rpsB;Note=putative 30S ribosomal subunit protein S2
+CP001226	Custom	T_undata_Frag1	117462	118130	.	+	.	ID=T_undata_Frag1_HCDSEM_155;Name=tsf;Note=putative protein chain elongation factor EF-Ts
+CP001226	Custom	T_undata_Frag1	118805	120289	.	-	.	ID=T_undata_Frag1_HCDSEM_157;Name=metG;Note=putative methionyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	121498	121773	.	+	.	ID=T_undata_Frag1_HCDSEM_159;Name=rpmB;Note=putative 50S ribosomal subunit protein L28
+CP001226	Custom	T_undata_Frag1	122590	123288	.	+	.	ID=T_undata_Frag1_HCDSEM_162;Name=cysH;Note=putative adenylylsulfate reductase
+CP001226	Custom	T_undata_Frag1	127809	128003	.	+	.	ID=T_undata_Frag1_HCDSEM_168;Name=rpmI;Note=putative 50S ribosomal subunit protein L35
+CP001226	Custom	T_undata_Frag1	128006	128401	.	+	.	ID=T_undata_Frag1_HCDSEM_169;Name=rplT;Note=putative 50S ribosomal subunit protein L20
+CP001226	Custom	T_undata_Frag1	128479	129216	.	+	.	ID=T_undata_Frag1_HCDSEM_170;Name=pheS;Note=putative phenylalanyl-tRNA synthetase, alpha subunit
+CP001226	Custom	T_undata_Frag1	129191	131011	.	+	.	ID=T_undata_Frag1_HCDSEM_171;Name=HCDSEM_171;Note=hypothetical protein HCDSEM_171
+CP001226	Custom	T_undata_Frag1	131565	132719	.	+	.	ID=T_undata_Frag1_HCDSEM_173;Name=HCDSEM_173;Note=putative cytochrome b
+CP001226	Custom	T_undata_Frag1	132719	133300	.	+	.	ID=T_undata_Frag1_HCDSEM_174;Name=HCDSEM_174;Note=putative cytochrome c1
+CP001226	Custom	T_undata_Frag1	133280	133762	.	-	.	ID=T_undata_Frag1_HCDSEM_175;Name=clpP;Note=putative ATP-dependent Clp protease proteolytic subunit
+CP001226	Custom	T_undata_Frag1	134551	136656	.	+	.	ID=T_undata_Frag1_HCDSEM_177;Name=alaS;Note=putative alanyl-tRNA synthetase
+CP001226	Custom	T_undata_Frag1	136649	137272	.	+	.	ID=T_undata_Frag1_HCDSEM_178;Name=rpsD;Note=30S ribosomal subunit protein S4
+CP001226	Custom	T_undata_Frag1	137273	137803	.	-	.	ID=T_undata_Frag1_HCDSEM_179;Name=HCDSEM_179;Note=hypothetical protein HCDSEM_179
+CP001226	Custom	T_undata_Frag1	137803	138333	.	-	.	ID=T_undata_Frag1_HCDSEM_180;Name=HCDSEM_180;Note=putative cytochrome C oxidase assembly protein
+CP001226	Custom	T_undata_Frag1	138318	139910	.	-	.	ID=T_undata_Frag1_HCDSEM_181;Name=HCDSEM_181;Note=putative cytochrome c oxidase, subunit I
+CP001226	Custom	T_undata_Frag1	139954	140688	.	-	.	ID=T_undata_Frag1_HCDSEM_182;Name=HCDSEM_182;Note=putative cytochrome c oxidase, subunit II
+CP001226	Custom	T_undata_Frag1	141662	142129	.	-	.	ID=T_undata_Frag1_HCDSEM_184;Name=greA;Note=putative transcription elongation factor GreA
+CP001226	Custom	T_undata_Frag1	143002	143721	.	-	.	ID=T_undata_Frag1_HCDSEM_188;Name=HCDSEM_188;Note=hypothetical protein HCDSEM_188
